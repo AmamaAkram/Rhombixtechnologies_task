@@ -1,2 +1,11 @@
 # Rhombixtechnologies_task
-UI/UX design project including Login, Signup, and Web Dashboard screen created in Figma. 
+## Task 1: Login & Signup Screens
+This task includes UI designs for user authentication:
+- Login Screen
+- Signup Screen
+
+## Task 2: Web Dashboard Screen
+This task includes a dashboard design where users can view and manage data after login.
+
+## Tool Used
+Figma
